@@ -243,9 +243,9 @@ footer{padding-block:32px 48px; font-size:13px; color:var(--muted)}
         <span class="k">Research</span>
         <h3>Decisions under scarcity and disruption</h3>
         <ul>
-          <li><a href="#research">Allocation of Scarce Inventory Across Locations</a><small>with Prof. Zhan Pang · POMS 2026, INFORMS 2026</small></li>
-          <li><a href="#research">Supply Chain Resilience Modeling with TSMC</a><small>with Prof. David Simchi-Levi · POMS 2027</small></li>
-          <li><a href="#research">LLM Elicited Covariates for Inventory</a><small>with Prof. J. George Shanthikumar</small></li>
+          <li><a href="#research">Dynamic Allocation of Resources in Distribution Networks</a><small>with Prof. Zhan Pang · POMS 2026, INFORMS 2026</small></li>
+          <li><a href="#research">Supply Chain Resilience Modeling with TSMC</a><small>with Prof. David Simchi-Levi</small></li>
+          <li><a href="#research">Demand Forecasting with LLM-Elicited Demand Drivers</a><small>with Prof. J. George Shanthikumar</small></li>
         </ul>
       </article>
     </div>
@@ -259,8 +259,8 @@ footer{padding-block:32px 48px; font-size:13px; color:var(--muted)}
 
         <article class="paper">
           <div class="meta"><span class="live">● Ongoing since May 2025</span><span>with Prof. Zhan Pang</span></div>
-          <h3>Allocation of Scarce Inventory Across Competing Locations</h3>
-          <p>How should a fixed stockpile be rationed across locations whose demand is uncertain and still growing? I characterize the optimal dynamic policy and show that priorities between locations can reverse as shortages deepen. A near optimal heuristic needs only per-location forecasts. The setting is grounded in the 2022 U.S. mpox vaccine rollout.</p>
+          <h3>Dynamic Allocation of Resources in Distribution Networks</h3>
+          <p>How should a fixed stockpile be rationed across locations whose demand is uncertain and still growing? I characterized the optimal rationing policy and built a near optimal heuristic that needs only per-location forecasts. The setting is grounded in the 2022 U.S. mpox vaccine rollout.</p>
           <p class="venue"><b>POMS 2026</b> (Reno) · <b>INFORMS 2026</b> · Best Presentation, KDSA Research Symposium 2025</p>
           <div class="tags"><span class="tag">dynamic programming</span><span class="tag">hub-and-spoke networks</span><span class="tag">public health supply chains</span></div>
         </article>
@@ -268,16 +268,15 @@ footer{padding-block:32px 48px; font-size:13px; color:var(--muted)}
         <article class="paper">
           <div class="meta"><span class="live">● Ongoing since Jun 2026</span><span>with Prof. David Simchi-Levi · Purdue Data Science Center for Decision Making</span></div>
           <h3>Supply Chain Resilience Modeling with TSMC</h3>
-          <p>A mixed integer model of a multi-tier semiconductor supply network, from material suppliers down to individual process steps. Each node is stress-tested for time to recover (TTR), time to survive (TTS), and performance impact. Working with TSMC's Material Supply Planning team, the results set target buffer inventory, alternate sourcing, and disruption response plans for high-risk suppliers.</p>
-          <p class="venue">To be presented at <b>POMS 2027</b></p>
+          <p>Building a mixed integer model that scores TSMC's supplier-to-plant nodes on time to recover (TTR) and time to survive (TTS). The results set buffer inventory, prioritize resilience investments, and select alternate sources to qualify, so TSMC can prepare for and respond to disruptions. The model extends to the full multi-tier network.</p>
           <div class="tags"><span class="tag">mixed integer programming</span><span class="tag">risk exposure</span><span class="tag">semiconductors</span></div>
         </article>
 
         <article class="paper">
           <div class="meta"><span class="live">● Ongoing since Aug 2026</span><span>with Prof. J. George Shanthikumar</span></div>
-          <h3>LLM Elicited Covariates for Inventory Decisions</h3>
-          <p>Many demand drivers, such as weather and local events, are never recorded in sales data. This project uses a language model to retrieve them and feeds them into an ordering rule built for small samples. Backtesting uses grocery demand across seven European cities.</p>
-          <div class="tags"><span class="tag">data-driven inventory</span><span class="tag">small-sample learning</span></div>
+          <h3>Demand Forecasting with LLM-Elicited Demand Drivers</h3>
+          <p>Built a demand forecasting pipeline in which an LLM identifies demand drivers missing from the data and their sources. Code builds the weekly values, and a rolling regression estimates their effects. Of 518 drivers named, 165 entered the forecasts of 14 product series of an online grocer, cutting forecast error by up to 9%.</p>
+          <div class="tags"><span class="tag">demand forecasting</span><span class="tag">regression</span><span class="tag">online grocery</span></div>
         </article>
 
         <article class="paper">
